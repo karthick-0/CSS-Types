@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>CSS Methods & Styling Demo</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.internal-section{
+    background-color: lightyellow;
+    border: 3px solid orange;
+    padding: 20px;
+    margin: 20px;
+    font-family: Georgia;
+}
+
+.internal-section h2{
+    color: darkorange;
+}
+
+.internal-section p{
+    font-size:18px;
+    font-style: italic;
+}
+</style>
+</head>
+
+<body>
+
+<h1 style="text-align:center;">CSS Styling Methods</h1>
+<div style="background-color: lightblue;
+            border: 3px solid blue;
+            padding:20px;
+            margin:20px;
+            font-family: Arial;">
+
+<h2 style="color:darkblue;">Inline CSS Section</h2>
+
+<p style="font-size:18px;">
+This section uses <b>Inline CSS</b>. Styles are written directly inside the HTML tag.
+</p>
+
+<p style="text-decoration: underline;">
+Applied text styles like <b>bold</b>, <i>italic</i>, and <u>underlines</u> here.
+</p>
+
+</div>
+
+<div class="internal-section">
+
+<h2>Internal CSS Section</h2>
+
+<p>
+This section uses <b>Internal CSS</b> written inside the
+<b>&lt;style&gt;</b> tag inside the HTML document.
+</p>
+
+<p>
+In this Section , Font style, color, border and background are applied using internal CSS.
+</p>
+
+</div>
+
+<div class="external-section">
+
+<h2>External CSS Section</h2>
+
+<p>
+This section uses <b>External CSS</b> file from a separate stylesheet.
+</p>
+
+<p class="styled-text">
+Different fonts, colors, and background styles are applied from the external file.
+</p>
+
+</div>
+
+</body>
+</html>
